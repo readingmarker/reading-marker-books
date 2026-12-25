@@ -6,6 +6,7 @@ An open table of the books that have a full guide on [Reading Marker](https://re
 **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 - Rows: 917 books (every `/books/<slug>` page in the site's sitemap on 2026-12-22)
+- Updated 2026-12-24: publication years, title spellings, author names and age guidance corrected in 85 places (metadata only; same rows and columns)
 - Books with a public Editor's rating: 227
 - Books on at least one reading list: 73 (fantasy 17, romance 21, young adult 20, business & self-help 23)
 - Files: `reading_marker_books.csv` (UTF-8, comma-separated, header row) and `reading_marker_books.json` (same rows under `books`, plus source, license, generated date and count)
